@@ -7,7 +7,11 @@ SIM ?= icarus
 TOPLEVEL_LANG ?= verilog
 
 # Processors
+<<<<<<<< HEAD:tests/hardware/pc_one_five_stage_pipelined_rv32i/Makefile
 VERILOG_SOURCES += $(PWD)/../../../hardware/processors/five_stage_pipelined_rv32i_core/five_stage_pipelined_rv32i_core.v
+========
+VERILOG_SOURCES += $(PWD)/../../../hardware/processors/single_cycle_rv32i_core/single_cycle_rv32i_core.v
+>>>>>>>> origin/main:tests/hardware/RISCV_ACT_pc_one_single_cycle_rv32i/Makefile
 
 # Processor Lib files
 VERILOG_SOURCES += $(PWD)/../../../hardware/processors/lib/*.v
