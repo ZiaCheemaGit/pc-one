@@ -15,8 +15,7 @@ LINKER = ../../../../software/BIOS/link.ld
 SRC  = vga_test.c ../../../../software/BIOS/crt0.S
 
 # Other Sources
-DRIVER_SRC = $(wildcard ../../../../software/drivers/*.c)
-LIB_SRC = $(wildcard ../../../../software/lib/*.c)
+DRIVER_SRC = $(wildcard ../../../../software/BIOS/src/*.c)
 
 # Output files
 ELF  = $(BUILD_DIR)/vga_test.elf
